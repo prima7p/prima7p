@@ -10,8 +10,7 @@
 
   </a>
 
-  ### Hi there 👋
-   Pendidikan Teknologi Informasi 25 Filkom | Universitas Brawijaya
+ Information Technology Education 25, Faculty of Computer Science (Filkom) | Brawijaya University
 
   <br/>
 
