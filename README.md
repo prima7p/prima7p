@@ -34,11 +34,6 @@
 
 -----
 
-<div align="center">
-  <a href="https://github.com/JoshuaThadi">
-    <img width="100%" src="https://raw.githubusercontent.com/JoshuaThadi/Wall-E-Desk/refs/heads/main/Live%20Wallpapers/luffy1.gif" alt="Header Banner" />
-  </a>
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111b21,100:263d47&height=150&section=footer" width="100%" alt="Footer" />
 
