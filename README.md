@@ -6,9 +6,6 @@
 
 <br/>
 
-<div align="center">
-  <img src="assets/plate-who.svg" width="100%" alt="Siapa Saya"/>
-</div>
 
 <img align="right" src="assets/dev-console.svg" width="330" alt="Terminal profil Primada Purnama"/>
 
