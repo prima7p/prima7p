@@ -213,46 +213,46 @@ function renderContribSVG({ totalContributions, days }, updatedStr) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" fill="none">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050505"/>
-      <stop offset="100%" stop-color="#0c0c0c"/>
+      <stop offset="0%" stop-color="#080706"/>
+      <stop offset="100%" stop-color="#110e0a"/>
     </linearGradient>
     <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#e5e5e5" stop-opacity="0.28"/>
-      <stop offset="65%" stop-color="#737373" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#92400e" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#080706" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="bottomRule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#404040"/>
-      <stop offset="50%" stop-color="#d4d4d4"/>
-      <stop offset="100%" stop-color="#404040"/>
+      <stop offset="0%" stop-color="#92400e"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#92400e"/>
     </linearGradient>
   </defs>
 
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="3" fill="url(#bgGrad)" stroke="#242424" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="3" fill="url(#bgGrad)" stroke="#2c2214" stroke-width="1"/>
   <rect x="0" y="${H - 2.5}" width="${W}" height="2.5" fill="url(#bottomRule)"/>
 
   <!-- Header labels -->
-  <text x="${padL}" y="32" fill="#a3a3a3" fill-opacity="0.88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="3.4">AKTIVITAS KONTRIBUSI</text>
-  <text x="${W - padR}" y="32" text-anchor="end" fill="#f5f5f5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2.2">${formatNumber(totalContributions)} DALAM SETAHUN TERAKHIR</text>
-  <text x="${W - padR}" y="49" text-anchor="end" fill="#737373" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" letter-spacing="2">DIPERBARUI ${updatedStr}</text>
+  <text x="${padL}" y="32" fill="#fbbf24" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="3.4">AKTIVITAS KONTRIBUSI</text>
+  <text x="${W - padR}" y="32" text-anchor="end" fill="#faf5eb" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2.2">${formatNumber(totalContributions)} DALAM SETAHUN TERAKHIR</text>
+  <text x="${W - padR}" y="49" text-anchor="end" fill="#8f7d65" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" letter-spacing="2">DIPERBARUI ${updatedStr}</text>
 
   <!-- Gridlines -->
   ${gridYs
     .map(
       (y) =>
-        `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#1f1f1f" stroke-width="1" stroke-dasharray="3 5"/>`
+        `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#241c11" stroke-width="1" stroke-dasharray="3 5"/>`
     )
     .join('\n  ')}
-  <line x1="${padL}" y1="${baseY}" x2="${W - padR}" y2="${baseY}" stroke="#2e2e2e" stroke-width="1"/>
+  <line x1="${padL}" y1="${baseY}" x2="${W - padR}" y2="${baseY}" stroke="#382b1a" stroke-width="1"/>
 
   <!-- Area & Line -->
   <path d="${areaPath}" fill="url(#areaGrad)"/>
-  <path d="${linePath}" stroke="#e5e5e5" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="${linePath}" stroke="#f59e0b" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
 
   ${
     peak.count > 0
-      ? `<circle cx="${peak.x.toFixed(1)}" cy="${peak.y.toFixed(1)}" r="6" fill="#ffffff" fill-opacity="0.16"/>
-  <circle cx="${peak.x.toFixed(1)}" cy="${peak.y.toFixed(1)}" r="2.6" fill="#fafafa"/>`
+      ? `<circle cx="${peak.x.toFixed(1)}" cy="${peak.y.toFixed(1)}" r="6" fill="#fbbf24" fill-opacity="0.20"/>
+  <circle cx="${peak.x.toFixed(1)}" cy="${peak.y.toFixed(1)}" r="2.6" fill="#fcd34d"/>`
       : ''
   }
 
@@ -260,7 +260,7 @@ function renderContribSVG({ totalContributions, days }, updatedStr) {
   ${monthLabels
     .map(
       (m) =>
-        `<text x="${m.x.toFixed(1)}" y="${H - 18}" fill="#7a7a7a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" letter-spacing="1.8">${m.label}</text>`
+        `<text x="${m.x.toFixed(1)}" y="${H - 18}" fill="#8f7d65" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" letter-spacing="1.8">${m.label}</text>`
     )
     .join('\n  ')}
 </svg>
@@ -282,17 +282,17 @@ function renderStatsSVG({ totalContributions, streak, repos, stars, followers },
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" fill="none">
   <defs>
     <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050505"/>
-      <stop offset="100%" stop-color="#0c0c0c"/>
+      <stop offset="0%" stop-color="#080706"/>
+      <stop offset="100%" stop-color="#110e0a"/>
     </linearGradient>
     <linearGradient id="statsRule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#404040"/>
-      <stop offset="50%" stop-color="#d4d4d4"/>
-      <stop offset="100%" stop-color="#404040"/>
+      <stop offset="0%" stop-color="#92400e"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#92400e"/>
     </linearGradient>
   </defs>
 
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="3" fill="url(#statsBg)" stroke="#242424" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="3" fill="url(#statsBg)" stroke="#2c2214" stroke-width="1"/>
   <rect x="0" y="${H - 2.5}" width="${W}" height="2.5" fill="url(#statsRule)"/>
 
   ${cols
@@ -300,15 +300,15 @@ function renderStatsSVG({ totalContributions, streak, repos, stars, followers },
       const cx = colW * idx + colW / 2;
       const divider =
         idx > 0
-          ? `<line x1="${(colW * idx).toFixed(1)}" y1="24" x2="${(colW * idx).toFixed(1)}" y2="${H - 34}" stroke="#1f1f1f" stroke-width="1"/>`
+          ? `<line x1="${(colW * idx).toFixed(1)}" y1="24" x2="${(colW * idx).toFixed(1)}" y2="${H - 34}" stroke="#241c11" stroke-width="1"/>`
           : '';
       return `${divider}
-  <text x="${cx.toFixed(1)}" y="46" text-anchor="middle" fill="#a3a3a3" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="3">${c.label}</text>
-  <text x="${cx.toFixed(1)}" y="96" text-anchor="middle" fill="#f5f5f5" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" letter-spacing="0.5">${c.value}</text>`;
+  <text x="${cx.toFixed(1)}" y="46" text-anchor="middle" fill="#fbbf24" fill-opacity="0.78" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="3">${c.label}</text>
+  <text x="${cx.toFixed(1)}" y="96" text-anchor="middle" fill="#faf5eb" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" letter-spacing="0.5">${c.value}</text>`;
     })
     .join('\n  ')}
 
-  <text x="28" y="${H - 15}" fill="#666666" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="2">DIPERBARUI ${updatedStr}</text>
+  <text x="28" y="${H - 15}" fill="#7a6a55" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="2">DIPERBARUI ${updatedStr}</text>
 </svg>
 `;
 }

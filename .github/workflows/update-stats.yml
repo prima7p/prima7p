@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Generate monochrome black stats SVGs
+      - name: Generate Obsidian Amber Gold stats SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: prima7p

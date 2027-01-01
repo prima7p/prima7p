@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 72" width="260" height="72" fill="none">
-  <text x="82" y="24" text-anchor="middle" fill="#b5b5b5" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-style="italic">tanpa formalitas,</text>
-  <text x="86" y="42" text-anchor="middle" fill="#b5b5b5" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-style="italic">sapa saja dulu</text>
-  <path d="M148 25 C 186 24, 208 42, 174 58 C 160 64, 146 65, 134 64" stroke="#a3a3a3" stroke-opacity="0.82" stroke-width="1.5" stroke-linecap="round"/>
-  <path d="M141 59 L 132 64 L 140 69" stroke="#a3a3a3" stroke-opacity="0.82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="82" y="24" text-anchor="middle" fill="#d4c4ac" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-style="italic">tanpa formalitas,</text>
+  <text x="86" y="42" text-anchor="middle" fill="#d4c4ac" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-style="italic">sapa saja dulu</text>
+  <path d="M148 25 C 186 24, 208 42, 174 58 C 160 64, 146 65, 134 64" stroke="#f59e0b" stroke-opacity="0.82" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M141 59 L 132 64 L 140 69" stroke="#f59e0b" stroke-opacity="0.82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
