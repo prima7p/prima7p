@@ -67,10 +67,4 @@ Bagi saya, kode yang baik adalah kode yang terasa mudah digunakan siapa saja, ra
 
 <br/><br/>
 
-<img src="assets/footer-mark.svg" width="58" alt="P7"/>
 
-<br/>
-
-<sub>Terima kasih sudah berkunjung · © Primada Purnama · Kota Bogor, Indonesia</sub>
-
-</div>
