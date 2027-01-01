@@ -1,48 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 198" width="900" height="198" fill="none">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#071015"/>
-      <stop offset="55%" stop-color="#09151c"/>
-      <stop offset="100%" stop-color="#0d1e27"/>
+      <stop offset="0%" stop-color="#050505"/>
+      <stop offset="55%" stop-color="#090909"/>
+      <stop offset="100%" stop-color="#111111"/>
     </linearGradient>
     <radialGradient id="emblemGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
-      <stop offset="65%" stop-color="#0f2027" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#071015" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#404040" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#5eead4"/>
-      <stop offset="50%" stop-color="#2dd4bf"/>
-      <stop offset="100%" stop-color="#0f766e"/>
+      <stop offset="0%" stop-color="#f5f5f5"/>
+      <stop offset="50%" stop-color="#a3a3a3"/>
+      <stop offset="100%" stop-color="#404040"/>
     </linearGradient>
   </defs>
 
-  <rect x="0.5" y="0.5" width="899" height="197" rx="3" fill="url(#cardBg)" stroke="#183340" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="197" rx="3" fill="url(#cardBg)" stroke="#242424" stroke-width="1"/>
   <rect x="0" y="0" width="3.5" height="198" fill="url(#barGrad)"/>
 
-  <!-- Subtle right sonar / compass watermark emblem -->
+  <!-- Subtle right compass watermark emblem -->
   <g transform="translate(768, 99)">
     <circle cx="0" cy="0" r="82" fill="url(#emblemGlow)"/>
-    <circle cx="0" cy="0" r="64" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1.4" stroke-dasharray="10 6 3 6"/>
-    <circle cx="0" cy="0" r="50" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="1.1"/>
-    <circle cx="0" cy="0" r="34" stroke="#5eead4" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="0" y1="-72" x2="0" y2="-56" stroke="#2dd4bf" stroke-opacity="0.5" stroke-width="1.2"/>
-    <line x1="0" y1="56" x2="0" y2="72" stroke="#2dd4bf" stroke-opacity="0.5" stroke-width="1.2"/>
-    <line x1="-72" y1="0" x2="-56" y2="0" stroke="#2dd4bf" stroke-opacity="0.5" stroke-width="1.2"/>
-    <line x1="56" y1="0" x2="72" y2="0" stroke="#2dd4bf" stroke-opacity="0.5" stroke-width="1.2"/>
-    <polygon points="0,-24 6,0 0,24 -6,0" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1" fill="#2dd4bf" fill-opacity="0.08"/>
-    <polygon points="-24,0 0,-6 24,0 0,6" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1" fill="none"/>
-    <circle cx="0" cy="0" r="4" fill="#5eead4" fill-opacity="0.7"/>
+    <circle cx="0" cy="0" r="64" stroke="#a3a3a3" stroke-opacity="0.25" stroke-width="1.4" stroke-dasharray="10 6 3 6"/>
+    <circle cx="0" cy="0" r="50" stroke="#b5b5b5" stroke-opacity="0.35" stroke-width="1.1"/>
+    <circle cx="0" cy="0" r="34" stroke="#d4d4d4" stroke-opacity="0.2" stroke-width="1"/>
+    <line x1="0" y1="-72" x2="0" y2="-56" stroke="#a3a3a3" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="0" y1="56" x2="0" y2="72" stroke="#a3a3a3" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="-72" y1="0" x2="-56" y2="0" stroke="#a3a3a3" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="56" y1="0" x2="72" y2="0" stroke="#a3a3a3" stroke-opacity="0.45" stroke-width="1.2"/>
+    <polygon points="0,-24 6,0 0,24 -6,0" stroke="#d4d4d4" stroke-opacity="0.48" stroke-width="1" fill="#ffffff" fill-opacity="0.06"/>
+    <polygon points="-24,0 0,-6 24,0 0,6" stroke="#a3a3a3" stroke-opacity="0.32" stroke-width="1" fill="none"/>
+    <circle cx="0" cy="0" r="4" fill="#e5e5e5" fill-opacity="0.68"/>
   </g>
 
   <!-- Quote text -->
-  <text x="48" y="72" fill="#edf7fa" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" letter-spacing="0.2">“Kode terbaik bukan yang paling rumit,</text>
-  <text x="58" y="103" fill="#edf7fa" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" letter-spacing="0.2">melainkan yang paling jelas dipahami.”</text>
+  <text x="48" y="72" fill="#f5f5f5" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" letter-spacing="0.2">“Kode terbaik bukan yang paling rumit,</text>
+  <text x="58" y="103" fill="#f5f5f5" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" letter-spacing="0.2">melainkan yang paling jelas dipahami.”</text>
 
   <!-- Attribution -->
-  <text x="48" y="134" fill="#2dd4bf" fill-opacity="0.78" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="3.2">PRIMADA PURNAMA  ·  FILKOM UNIVERSITAS BRAWIJAYA</text>
+  <text x="48" y="134" fill="#b5b5b5" fill-opacity="0.85" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="3.2">PRIMADA PURNAMA  ·  FILKOM UNIVERSITAS BRAWIJAYA</text>
 
   <!-- Subtle bottom rule & note -->
-  <line x1="48" y1="152" x2="585" y2="152" stroke="#183340" stroke-width="1"/>
-  <text x="48" y="174" fill="#7da2b0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.8">Pelajari polanya, bangun dari dasar, lalu sempurnakan.</text>
+  <line x1="48" y1="152" x2="585" y2="152" stroke="#242424" stroke-width="1"/>
+  <text x="48" y="174" fill="#808080" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.8">Pelajari polanya, bangun dari dasar, lalu sempurnakan.</text>
 </svg>
