@@ -12,9 +12,9 @@
 
 <img align="right" src="assets/dev-console.svg" width="330" alt="Terminal profil Primada Purnama"/>
 
-**Mahasiswa Pendidikan Teknologi Informasi '25**, Fakultas Ilmu Komputer (FILKOM) — Universitas Brawijaya, berasal dari Kota Bogor.
+**Mahasiswa Pendidikan Teknologi Informasi '25**, Fakultas Ilmu Komputer (FILKOM) Universitas Brawijaya, berasal dari Kota Bogor.
 
-Saya senang membangun proyek yang nyata dari nol — mulai dari aplikasi web dengan **Laravel & PHP**, game 2D menggunakan **Godot**, hingga eksperimen computer vision dengan **Python**.
+Saya senang membangun proyek yang nyata dari nol mulai dari aplikasi web dengan **Laravel & PHP**, game 2D menggunakan **Godot**, hingga eksperimen computer vision dengan **Python**.
 
 Bagi saya, kode yang baik adalah kode yang terasa mudah digunakan siapa saja, rapi di balik layar, dan terus berkembang lewat proses belajar setiap hari.
 
